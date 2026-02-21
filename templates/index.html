@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Waste Classification</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+        }
+        .container {
+            width: 420px;
+            margin: 80px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 20px;
+        }
+        input[type=file] {
+            margin: 15px 0;
+        }
+        button {
+            padding: 10px 18px;
+            border: none;
+            background-color: #2c7be5;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 10px;
+            background: #eef2f7;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Smart Waste Classification</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required>
+        <br>
+        <button type="submit">Classify</button>
+    </form>
+
+    {% if prediction %}
+    <div class="result">
+        <p><strong>Waste Category:</strong> {{ prediction }}</p>
+        <p><strong>Biodegradable:</strong> {{ biodegradable }}</p>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>

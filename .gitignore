@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Dataset (too large for GitHub)
+dataset/
+
+# Model weights (optional: keep or remove)
+models/*.pth
+
+# OS files
+.DS_Store
+Thumbs.db

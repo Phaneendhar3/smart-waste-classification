@@ -1,0 +1,10 @@
+{
+  "battery": false,
+  "glass": false,
+  "metal": false,
+  "organic_waste": true,
+  "paper_cardboard": true,
+  "plastic": false,
+  "textiles": false,
+  "trash": false
+}
